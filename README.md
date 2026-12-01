@@ -8,11 +8,11 @@ with the existing gpt-6-luna agent and server tools. Deploy Functions and Hostin
 together to enable the new endpoint; no extra secret is required beyond
 `OPENAI_API_KEY` with GPT-Live access. See `docs/architecture.md` and `docs/contracts.md`.
 
-Voice validation: `npm test -- --maxWorkers=2`, `npm run build` and
-`npm --prefix functions run build`. Feature E2E scenarios are included in
+Voice validation: `pnpm test -- --maxWorkers=2`, `pnpm build` and
+`pnpm --dir functions build`. Feature E2E scenarios are included in
 `tests/e2e/voice.spec.ts`; their execution is temporarily paused by `AGENTS.md`.
 After E2E execution is explicitly re-enabled, the opt-in paid provider smoke on macOS is
-`RUN_VOICE_LIVE=1 npm run test:voice:live`. It uses synthetic speech, fixture
+`RUN_VOICE_LIVE=1 ppnpm test:voice:live`. It uses synthetic speech, fixture
 Firebase identity and fixture books with the real voice provider, gpt-6-luna
 and shared receipt tools; it never opens the microphone or production Firestore.
 The [OpenAI GPT-Live WebRTC guide](https://developers.openai.com/api/docs/guides/voice-webrtc)
@@ -26,36 +26,36 @@ A dark-only, internal expenses workspace for a UK LTD, with Saul Goodman as its 
 
 ## Run locally
 
-Requires Node 22 and npm. Firebase project: `rent-o-accountant`.
+Requires Node 22 and pnpm 12 (via Corepack: `corepack enable`). Firebase project: `rent-o-accountant`.
 
 ```bash
-npm ci
-npm --prefix functions ci
+pnpm install --frozen-lockfile
+pnpm --dir functions install --frozen-lockfile
 cp .env.example .env
 # Fill the public VITE_FIREBASE_* fields in .env.local, not server secrets.
 # Put OPENAI_API_KEY in .env, never in a VITE_ variable.
-npm run dev
+pnpm dev
 ```
 
-The frontend runs at http://localhost:5173. Without Firebase configuration, an explicitly labelled offline demo stores fictional data in this browser. With configuration, the app automatically resumes an anonymous server workspace and uses real AI; connection or provider failures never switch it to sample responses. `npm run build` produces `dist/`.
+The frontend runs at http://localhost:5173. Without Firebase configuration, an explicitly labelled offline demo stores fictional data in this browser. With configuration, the app automatically resumes an anonymous server workspace and uses real AI; connection or provider failures never switch it to sample responses. `pnpm build` produces `dist/`.
 
 For the live backend, create `functions/.env.rent-o-accountant` with `INTERNAL_ADMIN_EMAIL=your-authorised-google-email` and set `OPENAI_API_KEY` in Firebase Secret Manager. For the Functions emulator, put `OPENAI_API_KEY` in `functions/.secret.local` (ignored), then run:
 
 ```bash
-npm --prefix functions run build
+pnpm --dir functions build
 firebase emulators:start --only functions,firestore,auth
 ```
 
 The frontend currently uses live Firebase Auth unless explicitly pointed at an emulator; use the deployed Firebase Hosting origin for the live Google sign-in journey. For a full local emulator journey, connect Auth to port 9099 in `src/firebase.ts` and add localhost to Firebase's authorised domains. Never point tests with synthetic fixtures at the production database.
 
 ```bash
-npm test
-npm run build
-npm --prefix functions run build
-npm run test:e2e
+pnpm test
+pnpm build
+pnpm --dir functions build
+ppnpm test:e2e
 ```
 
-For E2E, install Chromium with `npx playwright install chromium`, or use an existing Chrome installation with `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e`.
+For E2E, install Chromium with `pnpm exec playwright install chromium`, or use an existing Chrome installation with `PLAYWRIGHT_CHANNEL=chrome ppnpm test:e2e`.
 
 ## Anonymous demo setup
 
@@ -128,7 +128,7 @@ Invoice images are processed for extraction/classification but are not retained 
 
 ```bash
 firebase functions:secrets:set OPENAI_API_KEY --project rent-o-accountant
-npm run build
+pnpm build
 firebase deploy --only hosting,functions:better-call-pet,firestore:rules --project rent-o-accountant
 ```
 

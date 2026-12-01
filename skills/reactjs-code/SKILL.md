@@ -87,7 +87,7 @@ export async function fetchPeople({ signal } = {}) {
   selects, dialogs, alerts, cards, tables, and every other primitive come from `components/ui/`.
   Never hand-roll a styled `<button>`, `<input>`, `<label>`, or a bordered `<div>` standing in for a
   card or a table.
-- Add a missing primitive with `npx shadcn@latest add <component>` and keep it as generated. Do not
+- Add a missing primitive with `pnpm dlx shadcn@latest add <component>` and keep it as generated. Do not
   fork a primitive into a bespoke variant.
 - Keep primitives at their stock API: the documented `variant` and `size` values, plus `className`
   for layout. Do not add project-specific props (`fullWidth`, `loading`, `iconLeft`).
