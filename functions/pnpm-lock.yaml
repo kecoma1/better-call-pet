@@ -189,8 +189,8 @@ importers:
         specifier: ^1.25.0
         version: 1.32.2(zod@4.6.7)
       '@openai/agents':
-        specifier: latest
-        version: 0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+        specifier: ^0.21.0
+        version: 0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       express:
         specifier: ^5.1.0
         version: 5.3.0
@@ -201,8 +201,8 @@ importers:
         specifier: ^7.0.0
         version: 7.4.0(firebase-admin@13.10.0)
       openai:
-        specifier: latest
-        version: 7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+        specifier: ^7.47.0
+        version: 7.47.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       pdf-lib:
         specifier: ^1.17.1
         version: 1.17.1
@@ -311,10 +311,6 @@ packages:
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@isaacs/fs-minipass@4.0.1':
-    resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
-    engines: {node: '>=18.0.0'}
-
   '@js-sdsl/ordered-map@4.4.2':
     resolution: {integrity: sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw==}
 
@@ -339,26 +335,26 @@ packages:
   '@nodable/entities@3.1.0':
     resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
 
-  '@openai/agents-core@0.22.0':
-    resolution: {integrity: sha512-gz7z2eIG+6mlScUdBG7v1k0w9SGC3KGBU5Wko9YXs8gMynBroQR6qnDGuKRzOgq2x8N9UJzn3b/KQpIAtvN9pA==}
+  '@openai/agents-core@0.21.0':
+    resolution: {integrity: sha512-P2jJhc85xrKpe9GUOHAVfPHqK52my49fD1CI0LnfYEvBUwZxJXQI6lgSwby9nWhvQECveM9OvBUglAXuArsHXw==}
     peerDependencies:
       zod: ^4.0.0
     peerDependenciesMeta:
       zod:
         optional: true
 
-  '@openai/agents-openai@0.22.0':
-    resolution: {integrity: sha512-HJkhp6PkXfa9CIzZoMLuM16YQVV8H/zQOIc0dEcWeNe4VOoev+dJXjBzlFF8SZnlGEb+4u5XAbJ85YHYqFWr2g==}
+  '@openai/agents-openai@0.21.0':
+    resolution: {integrity: sha512-Y1u1ek6FwKx8j+T7gRYcm4kKyN0irqsyZm0XUDZ+g+8s15tu4EhNwNJ92zOHGx7Vjkr2RugWBxTeNspHjw/lQw==}
     peerDependencies:
       zod: ^4.0.0
 
-  '@openai/agents-realtime@0.22.0':
-    resolution: {integrity: sha512-orY61QWNz6QaNfcu6RqPfaJ2QtXLB4Yw3ErVfOzIcMo/UxPRlZejrSiv5MqTyCNqy/J9s2tKgqdrrRGdjdnucg==}
+  '@openai/agents-realtime@0.21.0':
+    resolution: {integrity: sha512-nI0jGkSdivlXzS7HXAB1EVplaeSyoAvfM2ofHheJDJdshs3UQl3x405nmTflKWye+wQrqemK4uxL06NIhgvjHg==}
     peerDependencies:
       zod: ^4.0.0
 
-  '@openai/agents@0.22.0':
-    resolution: {integrity: sha512-ytI0Bebtd3at00nq+vTzkafdCqxbdD/xHEsIPCFdTQfjrXpGfeYQM8pPfdOnp0K4fnLshovHXEeQ/xXfg+SCPQ==}
+  '@openai/agents@0.21.0':
+    resolution: {integrity: sha512-NpJ74/dGbpYZiRYF474pCaBpxqh4A8+WHbZmaEZVQpRqieZAVH+MV4fesR9MtRGUZfpW5B91zuHzIilQp2iSxQ==}
     peerDependencies:
       zod: ^4.0.0
 
@@ -532,10 +528,6 @@ packages:
   call-bound@1.0.4:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
-
-  chownr@3.0.0:
-    resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
-    engines: {node: '>=18'}
 
   cliui@8.0.1:
     resolution: {integrity: sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==}
@@ -976,14 +968,6 @@ packages:
     engines: {node: '>=10.0.0'}
     hasBin: true
 
-  minipass@7.1.3:
-    resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
-    engines: {node: '>=16 || 14 >=14.17'}
-
-  minizlib@3.1.0:
-    resolution: {integrity: sha512-KZxYo1BUkWD2TVFLr0MQoM8vUUigWD3LlD83a/75BqC+4qE0Hb1Vo5v1FgcfaNXvfXzr+5EhQ6ing/CaBijTlw==}
-    engines: {node: '>= 18'}
-
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -1028,8 +1012,8 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
-  openai@7.65.0:
-    resolution: {integrity: sha512-n7tmWKiUptMIugQMGAEDsfeu8MsPLR4uHPFWRcUjy7Mn2w968TuAUMGOlvnh/AghLF1iz4zYop2RoxfHZFKaEw==}
+  openai@7.47.0:
+    resolution: {integrity: sha512-BYa2RYgocAv9WjPUJmNu8fICuA1fFhkTBEpiR3sC5L1K6v8Hnhc8pcnQEhu8l/+W1XKA+JUaBa7HpT+AK1s77w==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -1205,10 +1189,6 @@ packages:
   stubs@3.0.0:
     resolution: {integrity: sha512-PdHt7hHUJKxvTCgbKX9C1V/ftOcjJQgz8BZwNfV5c4B6dcGqlpelTbJ999jBGZ2jYiPAwcX5dP6oBwVlBlUbxw==}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
-    engines: {node: '>=18'}
-
   teeny-request@9.0.0:
     resolution: {integrity: sha512-resvxdc6Mgb7YEThw6G6bExlXKkv6+YbuzGg9xuXxSgxJF7Ozs+o8Y9+2R3sArdWdW8nOokoQb1yrpFB0pQK2g==}
     engines: {node: '>=14'}
@@ -1306,10 +1286,6 @@ packages:
 
   yallist@4.0.0:
     resolution: {integrity: sha512-3wdGidZyq5PB084XLES5TpOSRA3wjXAlIWMhum2kRcv/41Sn2emQ0dycQW4uZXLejwKvg6EsvbdlVL+FYEct7A==}
-
-  yallist@5.0.0:
-    resolution: {integrity: sha512-YgvUTfwqyc7UXVMrB+SImsVYSmTS8X/tSrtdNZMImM+n7+QTriRXyXim0mBrTXNeqzVF0KWGgHPeiyViFFrNDw==}
-    engines: {node: '>=18'}
 
   yargs-parser@21.1.1:
     resolution: {integrity: sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw==}
@@ -1451,10 +1427,6 @@ snapshots:
     dependencies:
       hono: 4.13.16
 
-  '@isaacs/fs-minipass@4.0.1':
-    dependencies:
-      minipass: 7.1.3
-
   '@js-sdsl/ordered-map@4.4.2':
     optional: true
 
@@ -1499,12 +1471,11 @@ snapshots:
   '@nodable/entities@3.1.0':
     optional: true
 
-  '@openai/agents-core@0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
+  '@openai/agents-core@0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       debug: 4.4.3
-      openai: 7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
-      tar: 7.5.22
+      openai: 7.47.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
     optionalDependencies:
       '@modelcontextprotocol/client': 2.4.0
       zod: 4.6.7
@@ -1517,10 +1488,10 @@ snapshots:
       - undici
       - ws
 
-  '@openai/agents-openai@0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
+  '@openai/agents-openai@0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
     dependencies:
-      '@openai/agents-core': 0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
-      openai: 7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      '@openai/agents-core': 0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      openai: 7.47.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
@@ -1531,11 +1502,10 @@ snapshots:
       - undici
       - ws
 
-  '@openai/agents-realtime@0.22.0(google-auth-library@10.9.1)(zod@4.6.7)':
+  '@openai/agents-realtime@0.21.0(google-auth-library@10.9.1)(zod@4.6.7)':
     dependencies:
-      '@openai/agents-core': 0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      '@openai/agents-core': 0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       '@types/ws': 8.18.2
-      openai: 7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       ws: 8.22.1
       zod: 4.6.7
     transitivePeerDependencies:
@@ -1548,12 +1518,12 @@ snapshots:
       - undici
       - utf-8-validate
 
-  '@openai/agents@0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
+  '@openai/agents@0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)':
     dependencies:
-      '@openai/agents-core': 0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
-      '@openai/agents-openai': 0.22.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
-      '@openai/agents-realtime': 0.22.0(google-auth-library@10.9.1)(zod@4.6.7)
-      openai: 7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      '@openai/agents-core': 0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      '@openai/agents-openai': 0.21.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
+      '@openai/agents-realtime': 0.21.0(google-auth-library@10.9.1)(zod@4.6.7)
+      openai: 7.47.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
@@ -1758,8 +1728,6 @@ snapshots:
     dependencies:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
-
-  chownr@3.0.0: {}
 
   cliui@8.0.1:
     dependencies:
@@ -2305,12 +2273,6 @@ snapshots:
   mime@3.0.0:
     optional: true
 
-  minipass@7.1.3: {}
-
-  minizlib@3.1.0:
-    dependencies:
-      minipass: 7.1.3
-
   ms@2.1.3: {}
 
   negotiator@1.1.0:
@@ -2345,7 +2307,7 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openai@7.65.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7):
+  openai@7.47.0(google-auth-library@10.9.1)(ws@8.22.1)(zod@4.6.7):
     optionalDependencies:
       google-auth-library: 10.9.1
       ws: 8.22.1
@@ -2551,14 +2513,6 @@ snapshots:
   stubs@3.0.0:
     optional: true
 
-  tar@7.5.22:
-    dependencies:
-      '@isaacs/fs-minipass': 4.0.1
-      chownr: 3.0.0
-      minipass: 7.1.3
-      minizlib: 3.1.0
-      yallist: 5.0.0
-
   teeny-request@9.0.0:
     dependencies:
       http-proxy-agent: 5.0.0
@@ -2641,8 +2595,6 @@ snapshots:
     optional: true
 
   yallist@4.0.0: {}
-
-  yallist@5.0.0: {}
 
   yargs-parser@21.1.1:
     optional: true
