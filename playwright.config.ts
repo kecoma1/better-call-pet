@@ -11,7 +11,7 @@ export default defineConfig({
       : {}),
   },
   webServer: {
-    command: `npm run dev -- --host 127.0.0.1 --port ${port} --strictPort`,
+    command: `pnpm dev --host 127.0.0.1 --port ${port} --strictPort`,
     url: baseURL,
     reuseExistingServer: !process.env.CI && !process.env.PLAYWRIGHT_PORT,
   },

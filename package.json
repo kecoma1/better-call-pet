@@ -2,6 +2,7 @@
   "name": "better-call-pet",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@12.25.1",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
@@ -12,7 +13,7 @@
     "test:e2e": "playwright test",
     "test:voice:live": "node --env-file=.env node_modules/vitest/vitest.mjs run --config qa/voice.vitest.config.ts",
     "preview": "vite preview --host 0.0.0.0",
-    "check": "npm test && npm run build && npm --prefix functions run build",
+    "check": "pnpm test && pnpm build && pnpm --dir functions build",
     "test:rules": "firebase emulators:exec --only firestore --project demo-bcp-chat \"vitest run --config vitest.rules.config.ts\""
   },
   "dependencies": {

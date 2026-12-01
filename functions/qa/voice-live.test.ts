@@ -1,5 +1,5 @@
 // Opt-in paid provider smoke: synthetic speech, fixture auth and fixture books.
-// RUN_VOICE_LIVE=1 npm run test:voice:live
+// RUN_VOICE_LIVE=1 ppnpm test:voice:live
 import express from "express";
 import { execFileSync } from "node:child_process";
 import { appendFile, mkdir, readFile } from "node:fs/promises";
